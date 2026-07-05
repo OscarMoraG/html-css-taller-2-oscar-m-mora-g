@@ -1,0 +1,59 @@
+/* Selector por etiqueta */
+button {
+    padding: 10px;
+}
+
+/* Selector por ID */
+#titulo-principal {
+    color: blue;
+}
+
+/* Selector por clase */
+.card {
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* Selector mixto */
+button.primary {
+    background-color: green;
+}
+
+/* Selector de atributo */
+[disabled] {
+    background-color: lightgray;
+}
+
+[href] {
+    color: red;
+}
+
+[href^="https"] {
+    font-weight: bold;
+}
+
+[href$=".pdf"] {
+    color: purple;
+}
+
+[type="email"] {
+    border: 2px solid blue;
+}
+
+/* Pseudoclases */
+.galeria li:first-child {
+    color: red;
+}
+
+.galeria li:last-child {
+    color: blue;
+}
+
+.galeria li:nth-child(3) {
+    color: green;
+}
+
+button:hover {
+    background-color: yellow;
+}
