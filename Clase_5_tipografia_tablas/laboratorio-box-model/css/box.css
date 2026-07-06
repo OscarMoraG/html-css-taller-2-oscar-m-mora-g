@@ -1,0 +1,48 @@
+/* Estilos base para todas las cajas */
+.box {
+    width: 250px;
+    background-color: lightblue;
+    padding: 10px;
+    margin: 20px;
+}
+
+/* Caja base */
+.content-box {
+}
+
+/* Demostración de padding */
+.padding-box {
+    padding: 40px;
+}
+
+/* Demostración de borde */
+.border-box {
+    border: 5px solid black;
+}
+
+/* Demostración de margen */
+.margin-box {
+    margin: 60px;
+}
+
+/* Demostración de esquinas redondeadas */
+.radius-box {
+    border-radius: 25px;
+}
+
+/* Demostración de overflow */
+.overflow-box {
+    height: 100px;
+    overflow: scroll;
+}
+.overflow-visible {
+    overflow: visible;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.overflow-auto {
+    overflow: auto;
+}
