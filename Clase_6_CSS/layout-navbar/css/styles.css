@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Encabezado principal */
+header {
+    padding: 2rem;
+    background-color: lightgray;
+}
+
+/* Navegación usando Flexbox */
+nav {
+    display: flex;
+
+    /* Distribuye horizontalmente los enlaces */
+    justify-content: center;
+
+    /* Centra verticalmente los elementos */
+    align-items: center;
+
+    /* Espacio entre enlaces */
+    gap: 2rem;
+
+    /* Dirección principal */
+    flex-direction: row;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Contenedor de tarjetas */
+.cards {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+/* Tarjetas */
+.card {
+    position: relative;
+
+    width: 30%;
+
+    padding: 2rem;
+
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+/* Elemento absoluto dentro del contenedor relativo */
+.badge {
+    position: absolute;
+
+    top: 10px;
+    right: 10px;
+
+    background-color: orange;
+
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+/* Botón fijo */
+.floating-button {
+    position: fixed;
+
+    right: 20px;
+    bottom: 20px;
+
+    width: 60px;
+    height: 60px;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 2rem;
+
+    z-index: 1000;
+}

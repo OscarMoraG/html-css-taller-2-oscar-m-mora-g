@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 2rem;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.gallery {
+    display: flex;
+
+    /* Permite que las tarjetas pasen a una nueva línea */
+    flex-wrap: wrap;
+
+    /* Alineación horizontal */
+    justify-content: center;
+
+    /* Alineación vertical */
+    align-items: center;
+
+    /* Alineación entre filas */
+    align-content: center;
+
+    gap: 2rem;
+}
+
+.card {
+    width: 20%;
+    min-width: 200px;
+
+    padding: 1rem;
+
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+/* Modifica el orden visual */
+.order-first {
+    order: -1;
+}
+
+/* Envía la tarjeta al final */
+.order-last {
+    order: 2;
+}
