@@ -4,55 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/styles.css">
-    <title>Tabla Académica</title>  
+    <title>Refactorización BEM</title>
 </head>
 <body>
-    <div class="card">
-    <h1>Bootcamp CampusLands</h1>
+    <section class="card">
 
-    <h2>Ruta de Formación HTML y CSS</h2>
+    <h2 class="card__title">
+        Plan Básico
+    </h2>
 
-    <p>
-        Bienvenido al proceso de formación en desarrollo web.
-        <strong>La práctica constante</strong> es fundamental para el aprendizaje.
+    <p class="card__text">
+        Ideal para comenzar en el desarrollo web.
     </p>
-</div>
 
-<table>
-    <tr>
-        <th>Sesión</th>
-        <th>Tema</th>
-        <th>Duración</th>
-        <th>Responsable</th>
-    </tr>
+    <button class="card__button">
+        Seleccionar
+    </button>
 
-    <tr>
-        <td>1</td>
-        <td>HTML Básico</td>
-        <td>3 horas</td>
-        <td>Instructor HTML</td>
-    </tr>
+</section>
 
-    <tr>
-        <td>2</td>
-        <td>Formularios</td>
-        <td>3 horas</td>
-        <td>Instructor HTML</td>
-    </tr>
+<section class="card card--featured">
 
-    <tr>
-        <td>3</td>
-        <td>CSS Básico</td>
-        <td>3 horas</td>
-        <td>Instructor CSS</td>
-    </tr>
+    <h2 class="card__title">
+        Plan Premium
+    </h2>
 
-    <tr>
-        <td>4</td>
-        <td>Flexbox</td>
-        <td>3 horas</td>
-        <td>Instructor CSS</td>
-    </tr>
-</table>
+    <p class="card__text">
+        Incluye acceso completo a todos los módulos y proyectos.
+    </p>
+
+    <button class="card__button card__button--primary">
+        Comprar
+    </button>
+
+</section>
 </body>
 </html>

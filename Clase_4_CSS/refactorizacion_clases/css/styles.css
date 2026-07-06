@@ -1,36 +1,40 @@
-body {
-    font-family: Arial, sans-serif;
-    line-height: 1.5;
-}
+/* =========================
+BLOQUE
+========================= */
 
 .card {
-    background-color: lightgray;
+    border: 1px solid black;
     padding: 20px;
     margin: 20px;
-    border: 2px solid black;
-    border-radius: 15px;
 }
 
-h1 {
-    text-transform: uppercase;
-    text-align: center;
+
+/* =========================
+ELEMENTOS
+========================= */
+
+.card__title {
+    font-size: 24px;
 }
 
-h2 {
-    text-decoration: underline;
+.card__text {
+    color: gray;
 }
 
-table {
-    border-collapse: collapse;
-    width: 100%;
-}
-
-th, td {
-    border: 1px solid black;
+.card__button {
     padding: 10px;
-    text-align: center;
 }
 
-th {
-    font-weight: bold;
+
+/* =========================
+MODIFICADORES
+========================= */
+
+.card--featured {
+    background-color: gold;
+}
+
+.card__button--primary {
+    background-color: green;
+    color: white;
 }

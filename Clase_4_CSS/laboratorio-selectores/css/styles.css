@@ -57,3 +57,11 @@ button.primary {
 button:hover {
     background-color: yellow;
 }
+.galeria li:nth-of-type(2) {
+    color: orange;
+}
+
+.empty-box:empty {
+    border: 2px dashed red;
+    height: 50px;
+}
